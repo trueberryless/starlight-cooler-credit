@@ -219,20 +219,20 @@ importers:
   docs:
     dependencies:
       '@astrojs/starlight':
-        specifier: ^0.42.8
-        version: 0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
+        specifier: ^0.43.3
+        version: 0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
       '@hideoo/starlight-plugins-docs-components':
         specifier: ^0.5.0
-        version: 0.5.0(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
+        version: 0.5.0(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
       '@trueberryless/starlight-plugins-docs-components':
         specifier: ^0.7.2
-        version: 0.7.2(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
+        version: 0.7.2(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
       astro:
         specifier: ^7.3.5
         version: 7.3.5(@types/node@24.12.0)(yaml@2.9.1)
       astro-contributors:
-        specifier: ^0.9.0
-        version: 0.9.0(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))
+        specifier: ^0.10.2
+        version: 0.10.2(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))
       sharp:
         specifier: ^0.35.4
         version: 0.35.4(@types/node@24.12.0)
@@ -240,14 +240,14 @@ importers:
         specifier: workspace:*
         version: link:../packages/starlight-cooler-credit
       starlight-links-validator:
-        specifier: ^0.26.0
-        version: 0.26.0(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)
+        specifier: ^0.27.2
+        version: 0.27.2(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)
 
   packages/starlight-cooler-credit:
     devDependencies:
       '@astrojs/starlight':
-        specifier: ^0.42.8
-        version: 0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
+        specifier: ^0.43.3
+        version: 0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
       astro:
         specifier: ^7.3.5
         version: 7.3.5(@types/node@24.12.0)(yaml@2.9.1)
@@ -390,8 +390,8 @@ packages:
   '@astrojs/sitemap@3.7.6':
     resolution: {integrity: sha512-QEKD3ubC0iJxpNzC4KvcKdxSP97U5SjuQ16+VkmUwx1TT+Hq7TIV8QGm/d2pvkN6+3GqGXLRzm7j6lZxHETm3A==}
 
-  '@astrojs/starlight@0.42.11':
-    resolution: {integrity: sha512-z5kNKF7HR5Ma0DQkRNgv/6vmcodL/d5LTUTFfuoYRLgSnoozsRoudBlmTrkd+/GzqBwsIStPcSqtpK9GZfSUwA==}
+  '@astrojs/starlight@0.43.3':
+    resolution: {integrity: sha512-/VsF4gyWoJeoVvjWe40xHrL6b7SOWX72UPbvaVb8jeMso9GVWn9zY2OxjLWZLHr899D2fy+l9szFGsti3mfFvA==}
     peerDependencies:
       '@astrojs/markdown-remark': ^7.3.0
       astro: ^7.2.10
@@ -1282,9 +1282,6 @@ packages:
   '@types/node@24.12.0':
     resolution: {integrity: sha512-GYDxsZi3ChgmckRT9HPU0WEhKLP08ev/Yfcq2AstjrDASOYCSXeyjDsHg4v5t4jOj7cyDX3vmprafKlWIG9MXQ==}
 
-  '@types/picomatch@4.0.2':
-    resolution: {integrity: sha512-qHHxQ+P9PysNEGbALT8f8YOSHW0KJu6l2xU8DYY0fu/EmGxXdVnuTLvFUvBgPJMSqXq29SYHveejeAha+4AYgA==}
-
   '@types/sax@1.2.7':
     resolution: {integrity: sha512-rO73L89PJxeYM3s3pPPjiPgVVcymqU490g0YO5n5By0k2Erzj6tay/4lr1CHAAU4JyOWd1rpQ8bCf6cZfHU96A==}
 
@@ -1382,9 +1379,9 @@ packages:
     resolution: {integrity: sha512-COROpnaoap1E2F000S62r6A60uHZnmlvomhfyT2DlTcrY1OrBKn2UhH7qn5wTC9zMvD0AY7csdPSNwKP+7WiQw==}
     engines: {node: '>= 0.4'}
 
-  astro-contributors@0.9.0:
-    resolution: {integrity: sha512-GIDlHJrQFEMEkvWmZaQj7nKIw4db3CXrP9aJ6pvoJ3/kfw/O5aJt07163AlyLLtyh08hdSWOKJu9ChAvkyKtLA==}
-    engines: {node: '>=22.22.3'}
+  astro-contributors@0.10.2:
+    resolution: {integrity: sha512-DWE5PqnVWZ5nndT0IIXaCBjuLTybkbpahgtrntiLRQI+1tBf6bc9ZRiNKLtiMjjcphL+cntGbz7hNNNZ8/60WA==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
       astro: ^5.0.0 || ^6.0.0 || ^7.0.0
 
@@ -1739,8 +1736,9 @@ packages:
     resolution: {integrity: sha512-zPGsiS+dWoTZtZ4AtpA9Y+BdSFSNWvnouNlWNoUFyAM6xHOHmdCvqO3k8AIbdamCOv4gUFUVNPf6rJFfc4UiJw==}
     hasBin: true
 
-  i18next@26.3.6:
-    resolution: {integrity: sha512-Bu5Z2nAXgfVyM8xvW3jk9EKRIuX37PudsrBViThNFx7CR7aaYTpP01cxNB/E4c4UUzTDiAZRstEhsRfPOL/8xA==}
+  i18next@27.2.16:
+    resolution: {integrity: sha512-eSnnyDZknNWxoqasLCZxf6VsDFwIjLKgLExelNWn74t6rR/EgSE1IJB+KulmXCp2x9AGjGhCBEGUXVfg2HkJYw==}
+    engines: {node: '>=22'}
     peerDependencies:
       typescript: ^5 || ^6 || ^7
     peerDependenciesMeta:
@@ -2245,9 +2243,8 @@ packages:
   space-separated-tokens@2.0.2:
     resolution: {integrity: sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q==}
 
-  starlight-links-validator@0.26.0:
-    resolution: {integrity: sha512-b3JlzP5bczSDMQp10ST/Gldd6RNzcwpWfTrszzGPcqnuav2W31+MjyX92IXH+VCcG2pG9G1qyDcEcNuMRYi2ig==}
-    engines: {node: '>=22.12.0'}
+  starlight-links-validator@0.27.2:
+    resolution: {integrity: sha512-GgypMPmVcKfwIKKgOQXaCFWxOxF06uAaSSGLDjz8ymSue7Q3uLfg8qTvcqZKL0fmL04muoe2No3sZDvytETjrg==}
     peerDependencies:
       '@astrojs/starlight': '>=0.42.0'
       astro: '>=7.2.10'
@@ -2821,7 +2818,7 @@ snapshots:
       sitemap: 10.0.0
       zod: 4.6.7
 
-  '@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)':
+  '@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
       '@astrojs/markdown-satteri': 0.4.10
       '@astrojs/mdx': 8.1.6(@astrojs/markdown-satteri@0.4.10)(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))
@@ -2837,7 +2834,7 @@ snapshots:
       hast-util-to-html: 9.0.7
       hast-util-to-string: 3.0.1
       hastscript: 9.0.1
-      i18next: 26.3.6(typescript@6.0.3)
+      i18next: 27.2.16(typescript@6.0.3)
       klona: 2.0.6
       magic-string: 1.4.2
       mdast-util-directive: 3.1.0(supports-color@10.2.2)
@@ -2846,7 +2843,6 @@ snapshots:
       pagefind: 1.5.2
       remark-directive: 4.0.0(supports-color@10.2.2)
       satteri: 0.10.5
-      ultrahtml: 1.7.0
       unified: 11.0.5
       unist-util-visit: 5.1.0
       vfile: 6.0.3
@@ -3267,11 +3263,11 @@ snapshots:
     dependencies:
       '@expressive-code/core': 0.44.0
 
-  '@hideoo/starlight-plugins-docs-components@0.5.0(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))':
+  '@hideoo/starlight-plugins-docs-components@0.5.0(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))':
     dependencies:
-      '@astrojs/starlight': 0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
-      starlight-package-managers: 0.13.0(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
-      starlight-showcases: 0.3.2(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
+      '@astrojs/starlight': 0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
+      starlight-package-managers: 0.13.0(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
+      starlight-showcases: 0.3.2(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
 
   '@img/colour@1.1.0': {}
 
@@ -3560,11 +3556,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@trueberryless/starlight-plugins-docs-components@0.7.2(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))':
+  '@trueberryless/starlight-plugins-docs-components@0.7.2(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))':
     dependencies:
-      '@astrojs/starlight': 0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
-      '@hideoo/starlight-plugins-docs-components': 0.5.0(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
-      starlight-showcases: 0.3.2(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
+      '@astrojs/starlight': 0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
+      '@hideoo/starlight-plugins-docs-components': 0.5.0(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
+      starlight-showcases: 0.3.2(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
 
   '@tybys/wasm-util@0.10.3':
     dependencies:
@@ -3597,8 +3593,6 @@ snapshots:
   '@types/node@24.12.0':
     dependencies:
       undici-types: 7.16.0
-
-  '@types/picomatch@4.0.2': {}
 
   '@types/sax@1.2.7':
     dependencies:
@@ -3702,7 +3696,7 @@ snapshots:
 
   aria-query@5.3.2: {}
 
-  astro-contributors@0.9.0(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1)):
+  astro-contributors@0.10.2(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1)):
     dependencies:
       astro: 7.3.5(@types/node@24.12.0)(yaml@2.9.1)
 
@@ -4193,7 +4187,7 @@ snapshots:
 
   human-id@4.2.1: {}
 
-  i18next@26.3.6(typescript@6.0.3):
+  i18next@27.2.16(typescript@6.0.3):
     optionalDependencies:
       typescript: 6.0.3
 
@@ -4840,11 +4834,10 @@ snapshots:
 
   space-separated-tokens@2.0.2: {}
 
-  starlight-links-validator@0.26.0(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2):
+  starlight-links-validator@0.27.2(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2):
     dependencies:
       '@astrojs/markdown-satteri': 0.4.10
-      '@astrojs/starlight': 0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
-      '@types/picomatch': 4.0.2
+      '@astrojs/starlight': 0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
       astro: 7.3.5(@types/node@24.12.0)(yaml@2.9.1)
       github-slugger: 2.0.0
       hast-util-from-html: 2.0.3
@@ -4859,15 +4852,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  starlight-package-managers@0.13.0(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)):
+  starlight-package-managers@0.13.0(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)):
     dependencies:
-      '@astrojs/starlight': 0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
+      '@astrojs/starlight': 0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
 
-  starlight-showcases@0.3.2(@astrojs/starlight@0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)):
+  starlight-showcases@0.3.2(@astrojs/starlight@0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)):
     dependencies:
       '@astro-community/astro-embed-twitter': 0.5.11
       '@astro-community/astro-embed-youtube': 0.5.10
-      '@astrojs/starlight': 0.42.11(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
+      '@astrojs/starlight': 0.43.3(astro@7.3.5(@types/node@24.12.0)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
 
   string-width@7.2.0:
     dependencies:

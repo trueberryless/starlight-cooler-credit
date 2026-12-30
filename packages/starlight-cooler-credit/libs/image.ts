@@ -5,9 +5,6 @@ import { customImage } from "virtual:starlight-cooler-credit/images";
 import HoustonOmg from "../assets/houston_omg.png";
 import type { StarlightCoolerCreditConfig } from "./config";
 
-const houstonOmgAlt =
-  "A face with two large white eyes and a small round mouth, creating a 'WOW' expression. This character, named Houston, sticks out at the bottom of the card to show interest.";
-
 export function getCreditImage(): CreditImage | undefined {
   return resolveCreditImage(config, customImage);
 }
@@ -17,7 +14,7 @@ export function resolveCreditImage(
   customImage: ImageMetadata | undefined
 ): CreditImage | undefined {
   if (!config.showImage) return undefined;
-  if (!customImage) return { src: HoustonOmg, alt: houstonOmgAlt };
+  if (!customImage) return { src: HoustonOmg, alt: "" };
 
   return { src: customImage, alt: config.customImageAlt ?? "" };
 }

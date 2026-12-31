@@ -1,5 +1,13 @@
 # starlight-cooler-credit
 
+## 0.7.2
+
+### Patch Changes
+
+- [#168](https://github.com/trueberryless/starlight-cooler-credit/pull/168) [`da2a290`](https://github.com/trueberryless/starlight-cooler-credit/commit/da2a2904222c1336b76988eab0ef71b22211f146) Thanks [@trueberryless](https://github.com/trueberryless)! - Fixes the credit card adding a heading to the outline of every page. If you style the card title with an `h2` selector, use `.starlight-cooler-credit-title` instead.
+
+- [#168](https://github.com/trueberryless/starlight-cooler-credit/pull/168) [`da2a290`](https://github.com/trueberryless/starlight-cooler-credit/commit/da2a2904222c1336b76988eab0ef71b22211f146) Thanks [@trueberryless](https://github.com/trueberryless)! - Fixes screen readers announcing a long description of the default mascot image as part of the credit link on every page.
+
 ## 0.7.1
 
 ### Patch Changes
